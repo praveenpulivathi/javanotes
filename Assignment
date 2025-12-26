@@ -1,0 +1,57 @@
+                            Assignment - 1 (List of Integer)
+1. Find Avg From List
+2. Find Sum of All no of the List
+3. Find Sum of even no of the List
+4. Find Sum of odd no of the List
+5. Find Max and Min From the List
+6. Find 2nd Smallest and Largest no from the List
+7. Find 3 Min Value from the List
+8. Print List in Asc Order
+9. Print List in reverse Order
+10. Print Unique/distinct elements of the list
+11. Perform qube of each element and print element greater than 50 of the list
+12. Print Duplicate elements of the list
+13. Count each element of the list
+14. Reverse an Integer Array
+15. Find Common elements from two list
+16. Find Unique elements from two list
+17. Merge two unsorted array into a sorted array or list
+
+                            Assignment - 2 (List of String)
+
+1. Convert List of String in upper case.
+2. Count no of string starts with some specific character.
+3. Count each elements frequency.
+4. Print Duplicate Strings.
+5. Sort List of Strings by their length then Asc Order.
+6. Join List of Strings with Delimiter Prefix and Suffix.
+
+
+                            Assignment - 3 (String)
+
+1. Find First Non-Repeated Character from the string.
+2. Print the count of each character in a String.
+3. Palindrome Program.
+4. Reverse each word of String.
+5. Search A string value from HashMap
+
+                            Assignment - 4 (Number)
+
+1. Age of Person in Years.
+2. Sum of 10 Natural No
+3. Fibonacci Series
+
+
+                            Assignment - 5 (Object)
+
+1. Create an employee class with name, dept and salary. perform the following action
+    a. sort employee by their name
+    b. sort employee by their salary
+    c. sort employee by their salary then dept
+    d. sort by name in reverse order
+
+2. Create a Product Class with id, name, category and price. perform the following action
+    1. Print all product with specific category.
+    2. Print all product price > 20,000
+    3. Find all product of specific category that has price > 20,000
+    4. Find top 5 highest price products

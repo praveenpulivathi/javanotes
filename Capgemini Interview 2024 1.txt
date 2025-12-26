@@ -1,0 +1,64 @@
+Capgemini Interview 2024
+I have 6+ years of experience in java 8, spring boot, microservices, hibernet, rest api, junit, docker , kafka, kubernetes, CI/CD and AWS. I also have experience in banking domain.
+
+Barclays
+1. what is abstract class ?
+2. how to create custom exception ?
+3. can we write try without catch and finally
+4. how spring boot works ?
+5. what are classes are required and annotations will be used to create spring boot application
+6. create 2 list and print distinct integers using java 8
+7. print only those occur more that one time using java 8
+8. take a string and print first occurance of string using java 8
+
+Mercedes benz
+1. sort employee based on dept and then salary using java8.
+2. create string and find out characters repeating.
+3. how microservervices communicating each other
+4. what is docker and how it works.
+5. what is use of kubernates.
+
+citigroup
+HSBC
+13837142 - JAVA PROACTIVE _C2_PUNE - Client CUSTOMER-INDIRECT PROJECT
+13737401 - VC - INTEGRATION MULESOFT DEVELOPER  - Client DISCOUNT TIRE CO., INC 
+13521177 - BC&I_KAFKA + CORE JAVA + API ENGINEER FOR B2_SREEGANESH SIVADASAN Client BARCLAYS EXECUTION SERVICES LIMITED
+13771498 - SENIOR DEVELOPER AWS Client UNITED NATURAL FOODS, INC.
+13867242 - BUK_TM04_SOM23_MORTGAGES_G_JAVA TECH LEAD_C2 Client BARCLAYS EXECUTION SERVICES LIMITED
+
+
+Others
+
+1. Write a java program to rotate an array two times.
+	if array is 12345 output will be 34512
+
+2. swap two string variable without using third variable
+
+3. What is update in Hashmap in java 8. what is default threshold value.
+
+4. what is yield method.
+
+5. wait (), notify () and notifyAll are belongs to which class.
+x`
+6. Why wait(), notify(), and notifyAll() methods are present in Object class?
+
+7. Write a sample java program to explain Factory Design Pattern.
+
+8. is spring singleton same as java singleton ?
+
+9. Difference b/w collection and collections
+
+10. Difference b/w Comparable and Comparator
+
+11. Difference b/w Runnable and Callable
+
+12. Explain some new feature in java 17
+
+13. What is Record in java
+
+14. what to do if one service is down or slow in microservice
+
+15. what is circuit breaker in microservice, what is fallback
+
+
+
